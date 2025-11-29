@@ -1,0 +1,57 @@
+# Ignore ROOT files
+*.root
+
+# Ignore Parquet files
+*.parquet
+
+# Ignore image files
+*.png
+
+# Ignore PDF files
+*.pdf
+
+# Ignore CSV files
+*.csv
+
+*.tar
+
+*.tar.xz
+
+*.log
+
+*.pl
+
+*.pickle
+
+*.pt
+
+*.npy
+
+*.npz
+
+*.log
+
+*.tar
+
+*.pth.tar
+
+*.pkl
+
+*.out
+
+*.h5
+*.gz
+
+Miniconda3-latest-Linux-x86_64.sh
+pickles/
+DRN_AtoGG/
+logs/
+data_splits/
+models/
+My_1st_analysis/
+DRN-Run-II-Energy-Regression/
+ML4HEP_2025/
+miniconda3/
+.vscode-server/
+.antigravity-server/
+.cache/

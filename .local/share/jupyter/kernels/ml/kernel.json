@@ -1,0 +1,14 @@
+{
+ "argv": [
+  "/home/bbapi/miniconda3/envs/ml/bin/python",
+  "-m",
+  "ipykernel_launcher",
+  "-f",
+  "{connection_file}"
+ ],
+ "display_name": "Python (ml)",
+ "language": "python",
+ "metadata": {
+  "debugger": true
+ }
+}

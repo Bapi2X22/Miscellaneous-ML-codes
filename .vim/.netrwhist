@@ -1,0 +1,10 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =8
+let g:netrw_dirhist_8='/home/bbapi/pickles/A100_test/predictions/checkpoints'
+let g:netrw_dirhist_7='/home/bbapi/DRN_AtoGG/training'
+let g:netrw_dirhist_6='/home/bbapi/pickles/A100_test/SemiParam'
+let g:netrw_dirhist_5='/home/bbapi/pickles'
+let g:netrw_dirhist_4='/home/bbapi/DRN-Run-II-Energy-Regression/EM-ID-and-reco'
+let g:netrw_dirhist_3='/home/bbapi/DRN-Run-II-Energy-Regression/EM-ID-and-reco/models'
+let g:netrw_dirhist_2='/home/bbapi/models'
+let g:netrw_dirhist_1='/home/bbapi/pickles/checkpoints'
